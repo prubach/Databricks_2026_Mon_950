@@ -20,7 +20,6 @@ def calc_pi_paral(num_samples=100000):
     pi = (4.0 * count) / num_samples
     return pi
 
-
 def time_func(func, n):
     t0 = time()
     print(f'Running {func.__name__} with n={n}')
@@ -30,11 +29,12 @@ def time_func(func, n):
     elapsed = round(t1 - t0, 8)
     print(f'Done in {elapsed} sec')
 
+#print(inside(325))
 
 
-#time_func(calc_pi, 10_000_000)
-#time_func(calc_pi_paral, 500000000)
+time_func(calc_pi, 50_000_000)
+#time_func(calc_pi_paral, 20_000_000)
 
-#sc.stop()
-#sc = SparkContext('spark://yoga:7077')
-time_func(calc_pi_paral, 500_000_000)
+sc.stop()
+sc = SparkContext('spark://yoga:7077')
+#time_func(calc_pi_paral, 500_000_000)
