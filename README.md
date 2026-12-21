@@ -18,7 +18,6 @@ cd $SPARK_HOME/sbin
 ./start-master.sh
 ```
 This will report the URL of the master node, e.g. `spark://<hostname>:7077`. You can use this URL to connect to the cluster from your code.
-```
 
 On the same machine or another machine, you can start a worker node with the following command:
 ```
@@ -33,7 +32,7 @@ sc = SparkContext('spark://<hostname>:7077')
 before running any Spark code.
 
 
-# Graph examples in PySpark with Jupyter Notebook
+## Graph examples in PySpark with Jupyter Notebook
 
 Tested to run on Spark 4.3 with GraphFrames 0.12.3
 
